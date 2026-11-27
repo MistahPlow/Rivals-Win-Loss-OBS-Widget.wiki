@@ -1,7 +1,7 @@
 
-YT- https://www.youtube.com/@MistahPlow
+YT- https://www.youtube.com/@fraggorhythm
 
-Twitch- https://www.twitch.tv/mistah_plow
+Twitch- https://www.twitch.tv/fraggorhythm
 
 Twitter- https://x.com/MistahPlowMR
 
